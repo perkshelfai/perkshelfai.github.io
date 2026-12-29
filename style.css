@@ -39,6 +39,13 @@ em{font-style:normal;color:var(--accent2)}
 .chip{display:inline-flex;align-items:center;flex:none;min-height:40px;padding:0 13px;border:0;border-radius:10px;background:#eeeaff;color:#5332c8;font-size:14px;font-weight:700;text-decoration:none}
 .chip:hover{background:#e0d8ff}
 .pass .primary{display:flex;margin-top:14px}
+.pass label{display:block;margin:4px 0 8px;font-weight:600;overflow-wrap:anywhere}
+.pass input{display:block;width:100%;min-height:50px;padding:12px;border:1px solid #bfb8dd;border-radius:11px;background:#fff;color:inherit;font:16px Inter,"Segoe UI",sans-serif}
+.pass input[aria-invalid=true]{border-color:#aa2817}
+.error{margin-top:8px;color:#aa2817;font-size:14px;font-weight:600}
+.error:empty{display:none}
+.locked :is(#offers,#savedBtn){display:none}
+.locked main{padding-bottom:40px}
 .hint{margin-top:10px;font-size:13px;color:var(--muted)}
 
 #offers{margin-top:40px;scroll-margin-top:16px}

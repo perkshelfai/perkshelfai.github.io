@@ -139,7 +139,7 @@
     openDialog("How it works", [
       el("p", "", "Pick a provider or a group, open an offer, and follow the link to the provider’s own page. You sign up there, not here."),
       el("h3", "", "We never ask for your details"),
-      el("p", "", "There’s nothing to unlock, install or log in to. If a page that looks like ours asks for a password or card, close it."),
+      el("p", "", "There’s nothing to install and no account to make here. If a page that looks like ours asks for a password or card, close it."),
       el("h3", "", "Before you claim"),
       el("p", "", "Most free periods turn into a paid plan. Note the end date and cancel in time if you don’t want to pay."),
       el("h3", "", "Saved offers"),
@@ -152,8 +152,9 @@
   $("checked").textContent = data.checked;
   $("xLink").textContent = "@" + data.xAccount + " ↗";
   $("xLink").href = $("followLink").href = "https://x.com/" + data.xAccount;
-  $("xName").textContent = "@" + data.xAccount;
-  $("passCount").textContent = live().length;
+  document.querySelectorAll("[data-account]").forEach(function (n) { n.textContent = "@" + data.xAccount; });
+  document.querySelectorAll("[data-total]").forEach(function (n) { n.textContent = live().length; });
+  $("gateHours").textContent = data.unlockHours;
   $("shareLink").href = "https://x.com/intent/post?" + new URLSearchParams({
     text: "Official Claude, ChatGPT and Gemini offers in one list:", url: location.origin + location.pathname });
   render();

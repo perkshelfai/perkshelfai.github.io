@@ -3,6 +3,8 @@
    Check each offer's page before changing it, then update "checked". */
 window.PERKS = {
   xAccount: "imarun_chauhan",
+  unlock: true,       // false opens the list for everyone, with no follow or repost steps
+  unlockHours: 24,    // how long the list stays open in someone's browser
   checked: "29 December 2026",
   offers: [
     { id: "gemini-student-us", brand: "Gemini", plan: "Google AI Pro", perk: "12 months free", days: 365,
