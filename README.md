@@ -1,0 +1,10 @@
+# PerkShelf
+
+A small static list of official Claude, ChatGPT and Gemini trials and offers.
+
+- Edit offers and the X account in `offers.js`. Offers with an end date hide themselves once it passes.
+- Re-check every offer on the provider's own page regularly, then update `checked`.
+- Run locally: `python -m http.server 8000`, then open http://localhost:8000
+- Test: `node --test`
+
+All paths are relative, so it works from a sub-folder on any static host.

@@ -1,0 +1,104 @@
+*{box-sizing:border-box}
+:root{--ink:#14231f;--muted:#566760;--line:#dfe8e4;--bg:#f8fbfa;--green:#0b6b55;--green-dark:#074d3d;--mint:#dff3ec}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+.wrap{width:min(92%,1160px);margin-inline:auto}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.03em;font-weight:800}
+a{color:inherit}
+button,select{font:inherit;color:inherit;cursor:pointer}
+svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #35a88b;outline-offset:2px}
+[hidden]{display:none!important}
+.symbols{position:absolute;width:0;height:0}
+
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:23px;font-weight:800;letter-spacing:-.04em;text-decoration:none}
+.link{padding:8px 0;border:0;background:none;color:var(--green);font-weight:600}
+.link:hover{text-decoration:underline}
+.pill,.tabs button,select{min-height:44px;padding:0 15px;border:1px solid #cfdcd6;border-radius:12px;background:#fff;font-size:14px;font-weight:600}
+.pill{display:flex;align-items:center;gap:7px}
+.pill b,.count{padding:1px 8px;border-radius:7px;background:var(--mint);color:var(--green);font-size:13px;font-weight:700}
+.pill[aria-pressed=true],.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.primary{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border:0;border-radius:14px;background:var(--green);color:#fff;font-weight:700;text-align:center;text-decoration:none}
+.primary:hover{background:var(--green-dark)}
+
+.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;margin-top:26px;border:1px solid #cde8de;border-radius:28px;background:linear-gradient(115deg,#e4f6ef,#d6efe6);overflow:hidden}
+.copy{padding:48px 0 50px 9%}
+h1{font-size:clamp(42px,5.6vw,74px);line-height:1;letter-spacing:-.055em}
+em{font-style:normal;color:var(--green)}
+.copy p{max-width:420px;margin:20px 0 26px;font-size:17px;color:#3d4f48}
+.art{position:relative;align-self:end;display:flex;justify-content:center;align-items:flex-end;gap:14px;height:300px;padding-bottom:58px}
+.shelf{position:absolute;left:6%;right:6%;bottom:40px;height:18px;border-radius:6px;background:#0f5a48;box-shadow:0 14px 24px #0b6b5533}
+.ticket{display:grid;place-content:center;text-align:center;width:112px;border-radius:14px 14px 4px 4px;box-shadow:0 8px 20px #0b6b5522;font-size:14px;font-weight:600}
+.ticket b{font-size:48px;line-height:1;letter-spacing:-.05em}
+.t1{height:210px;background:#fff}
+.t2{height:164px;background:#ffd27a}
+.t3{height:122px;background:#8fe0c8}
+
+#offers{margin-top:40px;scroll-margin-top:16px}
+.heading{display:flex;align-items:center;gap:12px}
+h2{font-size:30px}
+.heading select{margin-left:auto}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:20px 0 14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{border-radius:99px;padding:0 18px}
+.pill:hover,.tabs button:hover,select:hover{border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:18px;margin-top:8px}
+.card{--tint:#e6effd;--accent:#234f9c;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}
+.card.Claude{--tint:#fdece2;--accent:#96421c}
+.card.ChatGPT{--tint:#ece9fb;--accent:#51409f}
+.card-head{padding:18px 20px 20px;background:var(--tint);border-bottom:2px dashed #fff}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.brand-tag{padding:5px 12px;border-radius:99px;background:#fff;color:var(--accent);font-size:13px;font-weight:700}
+.save{display:grid;place-items:center;width:44px;height:44px;margin:-4px -6px -4px 0;border:0;border-radius:50%;background:#fff}
+.save[aria-pressed=true]{color:var(--accent)}
+.save[aria-pressed=true] svg{fill:currentColor}
+.card h3{font-size:29px}
+.plan{margin-top:6px;color:var(--accent);font-weight:700}
+.card-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 14px}
+.line{display:flex;gap:9px;margin-bottom:9px;font-size:14px}
+.line svg{margin-top:2px;color:#71827b}
+.soon,.soon svg{color:#a5400c;font-weight:700}
+.details{align-self:flex-start;min-height:44px;margin-top:auto;padding:0;border:0;background:none;color:var(--green);font-weight:700}
+.details:hover{text-decoration:underline}
+.empty{grid-column:1/-1;padding:44px 16px;border:1px dashed #b9cbc3;border-radius:20px;background:#fff;text-align:center}
+.fine{max-width:760px;margin:30px 0;font-size:13px;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);background:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:22px 0}
+footer .brand{font-size:19px}
+.foot-links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
+
+dialog{width:min(92%,480px);max-height:88dvh;padding:28px;border:0;border-radius:22px;color:inherit}
+dialog::backdrop{background:#0d1f19a6}
+dialog h2{margin:0 44px 18px 0;font-size:26px}
+dialog h3{margin:20px 0 6px;font-size:16px;letter-spacing:-.01em}
+dialog p{color:var(--muted)}
+dialog p.soon{color:#a5400c}
+dialog .primary{display:flex;margin-top:24px}
+dialog .link{display:block;margin-top:10px;text-align:center}
+.close{position:absolute;top:16px;right:16px;width:44px;height:44px;border:0;border-radius:50%;background:#eef4f1;font-size:24px;line-height:1}
+.choice{display:block;width:100%;min-height:50px;margin-top:9px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:left;font-weight:600}
+.choice:hover{background:var(--mint)}
+
+@media (max-width:720px){
+  nav{gap:12px;min-height:64px}
+  .brand{font-size:20px;gap:8px}
+  .link{font-size:14px}
+  .pill{padding:0 11px}
+  .hero{grid-template-columns:1fr;margin-top:16px;text-align:center;border-radius:22px}
+  .copy{padding:32px 20px 8px}
+  .copy p{margin:16px auto 20px;font-size:16px}
+  .art{height:190px;padding-bottom:44px}
+  .shelf{bottom:28px}
+  .ticket{width:88px}.ticket b{font-size:34px}
+  .t1{height:130px}.t2{height:104px}.t3{height:82px}
+  .tabs{width:100%;gap:6px}
+  .tabs button{flex:1;padding:0 8px}
+  .toolbar select{width:100%}
+  h2{font-size:25px}
+}
+@media (max-width:380px){nav .brand{font-size:17px}.pill svg{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

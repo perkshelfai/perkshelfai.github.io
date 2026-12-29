@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PerkShelf · Free AI trials and plan offers</title>
+<meta name="description" content="An independent list of official Claude, ChatGPT and Gemini trials and offers, with who qualifies, when they end and what they cost afterwards.">
+<meta property="og:title" content="PerkShelf · Free AI trials and plan offers">
+<meta property="og:description" content="Official Claude, ChatGPT and Gemini offers, with who qualifies and when they end.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true"><defs>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+  <symbol id="i-who" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></symbol>
+  <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-place" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+</defs></svg>
+
+<header><nav class="wrap">
+  <a class="brand" href="./"><img src="./icon.svg" width="34" height="34" alt="">PerkShelf</a>
+  <button class="link" id="aboutBtn" type="button">How it works</button>
+  <button class="pill" id="savedBtn" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-save"/></svg>Saved <b id="savedCount">0</b></button>
+</nav></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="copy">
+      <h1>Good AI plans,<br><em>smaller bills.</em></h1>
+      <p>Official trials and offers for Claude, ChatGPT and Gemini. See who qualifies, when each one ends and what happens after.</p>
+      <button class="primary" id="findBtn" type="button">Find one for me</button>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="ticket t1"><b>12</b><span>months</span></div>
+      <div class="ticket t2"><b>6</b><span>months</span></div>
+      <div class="ticket t3"><b>7</b><span>days</span></div>
+      <div class="shelf"></div>
+    </div>
+  </section>
+
+  <section id="offers" aria-labelledby="offersTitle">
+    <div class="heading">
+      <h2 id="offersTitle">All offers</h2><span class="count" id="count" aria-live="polite"></span>
+      <select id="sort" aria-label="Sort offers">
+        <option value="picked">Our order</option>
+        <option value="soon">Ending soon</option>
+        <option value="long">Longest first</option>
+        <option value="brand">By provider</option>
+      </select>
+    </div>
+    <div class="toolbar">
+      <div class="tabs" id="tabs" role="group" aria-label="Provider"></div>
+      <select id="group" aria-label="Who it’s for"><option value="">Anyone</option></select>
+    </div>
+    <button class="link" id="clearBtn" type="button" hidden>Clear filters</button>
+    <div class="grid" id="grid"></div>
+    <noscript><p>This page needs JavaScript turned on to show the offers.</p></noscript>
+    <p class="fine">PerkShelf is independent and isn’t connected to Anthropic, OpenAI, Google or any partner named here. Offers were checked against the providers’ own pages on <span id="checked"></span> and can change. The provider decides who qualifies.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="./"><img src="./icon.svg" width="26" height="26" alt="">PerkShelf</a>
+  <span class="foot-links"><a id="shareLink" target="_blank" rel="noopener">Share on X ↗</a><a id="xLink" target="_blank" rel="noopener"></a></span>
+</div></footer>
+
+<dialog id="dialog" aria-labelledby="dialogTitle"><button class="close" id="closeBtn" type="button" aria-label="Close">×</button><div id="dialogBody"></div></dialog>
+<script src="./offers.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
