@@ -8,3 +8,5 @@ A small static list of official Claude, ChatGPT and Gemini trials and offers.
 - Test: `node --test`
 
 All paths are relative, so it works from a sub-folder on any static host.
+
+After changing a CSS, JS or icon file, raise the `?v=` number in `index.html` so browsers don’t use old cached files.

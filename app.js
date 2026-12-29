@@ -60,7 +60,9 @@
     save.dataset.save = o.id;
     save.setAttribute("aria-pressed", on);
     save.setAttribute("aria-label", "Save " + o.plan + ", " + o.who);
-    top.append(el("span", "brand-tag", o.brand), save);
+    var tag = el("span", "brand-tag");
+    tag.append(el("i", "", o.brand[0]), o.brand);
+    top.append(tag, save);
     head.append(top, el("h3", "", o.perk), el("p", "plan", o.plan));
     var more = button("details", "See details", function () { showOffer(o); });
     more.setAttribute("aria-label", "See details: " + o.plan + ", " + o.who);
@@ -149,7 +151,9 @@
 
   $("checked").textContent = data.checked;
   $("xLink").textContent = "@" + data.xAccount + " ↗";
-  $("xLink").href = "https://x.com/" + data.xAccount;
+  $("xLink").href = $("followLink").href = "https://x.com/" + data.xAccount;
+  $("xName").textContent = "@" + data.xAccount;
+  $("passCount").textContent = live().length;
   $("shareLink").href = "https://x.com/intent/post?" + new URLSearchParams({
     text: "Official Claude, ChatGPT and Gemini offers in one list:", url: location.origin + location.pathname });
   render();
