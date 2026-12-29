@@ -17,7 +17,7 @@
   }
   if (typeof module !== "undefined" && module.exports) { module.exports = postId; return; }
 
-  var data = root.PERKS, KEY = "perkshelf_open_until", LENGTH = data.unlockHours * 36e5;
+  var data = root.PERKS, KEY = "perkshelf_open_until_" + data.xAccount.toLowerCase(), LENGTH = data.unlockHours * 36e5;
   var $ = function (id) { return document.getElementById(id); };
   var followed = false, waitingFor = "", away = false, isOpen = false;
 

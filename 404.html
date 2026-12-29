@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · PerkShelf</title>
+<link rel="icon" href="/icon.svg?v=1ea5e761">
+<link rel="stylesheet" href="/style.css?v=e388ecd4">
+<script src="/offers.js?v=69146ddc"></script>
+<script>
+  // /ai_vaidehi (any upper/lower case) goes to that person's page.
+  var name = location.pathname.split("/")[1].replace(/^@/, "").toLowerCase();
+  var at = window.PERKS.people.map(function (p) { return p.toLowerCase(); }).indexOf(name);
+  if (at !== -1) location.replace("/" + (at + 1) + "/");
+</script>
+</head>
+<body>
+<main class="wrap" style="padding:60px 0">
+  <h1>Page not found</h1>
+  <p style="margin:18px 0 24px">There’s nothing at this address.</p>
+  <a class="primary" href="/">Go to PerkShelf</a>
+</main>
+</body>
+</html>

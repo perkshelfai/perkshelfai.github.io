@@ -2,7 +2,25 @@
    ends: when the offer stops, or "" if the provider gives no date. Ended offers hide themselves.
    Check each offer's page before changing it, then update "checked". */
 window.PERKS = {
+  // The main page uses this account.
   xAccount: "imarun_chauhan",
+  // Everyone here gets their own address: the first is /1, the second /2 and so on. Follow,
+  // post link and repost on that page all use their account. Only add new people at the end,
+  // so links already shared keep working. Then run: node build.js
+  people: [
+    "imarun_chauhan",
+    "Krishnasagrawal",
+    "BharukaShraddha",
+    "Ai_Vaidehi",
+    "aastha_mhaske",
+    "dkare1009",
+    "khushabu_27",
+    "_Ai_Yash_",
+    "Neha_Singh_Ai",
+    "AI_Anamika",
+    "eliana_usa",
+    "SachinKumar_76"
+  ],
   unlock: true,       // false opens the list for everyone, with no follow or repost steps
   unlockHours: 24,    // how long the list stays open in someone's browser
   checked: "29 December 2026",

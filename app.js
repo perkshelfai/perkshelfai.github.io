@@ -1,6 +1,9 @@
 (function () {
   "use strict";
   var data = window.PERKS, KEY = "perkshelf_saved";
+  // A personal page (made by build.js) has its number on <html data-page="...">.
+  var page = document.documentElement.dataset.page;
+  if (page) data.xAccount = data.people[page - 1];
   var $ = function (id) { return document.getElementById(id); };
   var state = { brand: "", savedOnly: false }, saved = [];
   try { saved = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) {}
